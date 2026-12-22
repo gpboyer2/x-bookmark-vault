@@ -7,7 +7,7 @@ No Premium. No account. No server. One `.user.js` file.
 
 [![Install](https://img.shields.io/badge/install-one--click-2ea44f?style=flat-square&logo=tampermonkey&logoColor=white)](https://raw.githubusercontent.com/gpboyer2/x-bookmark-vault/main/x-bookmark.user.js)
 [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-required-f5c518?style=flat-square)](https://www.tampermonkey.net/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/gpboyer2/x-bookmark-vault?style=flat-square)](https://github.com/gpboyer2/x-bookmark-vault/stargazers)
 
 <img src="docs/screenshot-en.png" alt="X Bookmark Vault — a bookmark library panel running on top of x.com" width="100%">
@@ -129,4 +129,4 @@ If this saved you from losing a post you cared about, a ⭐ on the repo helps ot
 
 ## License
 
-[MIT](LICENSE)
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).

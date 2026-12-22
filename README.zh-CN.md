@@ -7,7 +7,7 @@
 
 [![一键安装](https://img.shields.io/badge/一键安装-Tampermonkey%20脚本-2ea44f?style=flat-square&logo=tampermonkey&logoColor=white)](https://raw.githubusercontent.com/gpboyer2/x-bookmark-vault/main/x-bookmark.user.js)
 [![Tampermonkey](https://img.shields.io/badge/需要-Tampermonkey-f5c518?style=flat-square)](https://www.tampermonkey.net/)
-[![License: MIT](https://img.shields.io/badge/许可证-MIT-blue?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/许可证-MITNC--1.0-red?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/gpboyer2/x-bookmark-vault?style=flat-square)](https://github.com/gpboyer2/x-bookmark-vault/stargazers)
 
 <img src="docs/screenshot-zh.png" alt="X 帖子收藏库：运行在 x.com 页面上的收藏面板" width="100%">
@@ -127,4 +127,4 @@ X 自带的书签，基本是个死胡同：
 
 ## 许可证
 
-[MIT](LICENSE)
+MITNC-1.0（MIT + NO CLAUDE）—— 见 [LICENSE](LICENSE)。
